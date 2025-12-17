@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Status](https://img.shields.io/badge/Status-Ativo-success? style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Ativo-success?style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -121,10 +121,10 @@
 
 ```bash
 # Clone o repositório
-git clone https://github.com/bimadevfull/loja-virtual-completa.git
+git clone https://github.com/bimadevfull/lojaJS.git
 
 # Entre na pasta
-cd loja-virtual-completa
+cd lojaJS
 
 # Abra o arquivo index.html no navegador
 open index.html
@@ -132,7 +132,7 @@ open index.html
 
 ### Opção 2: Download Direto
 
-1. [Baixe o ZIP](https://github.com/bimadevfull/loja-virtual-completa/archive/refs/heads/main.zip)
+1. [Baixe o ZIP](https://github.com/bimadevfull/lojaJS/archive/refs/heads/main.zip)
 2. Extraia os arquivos
 3. Abra `index.html` em qualquer navegador moderno
 
@@ -143,7 +143,7 @@ open index.html
 Settings → Pages → Source:  main → root → Save
 
 # Seu site estará em: 
-# https://bimadevfull.github.io/loja-virtual-completa/
+# https://bimadevfull.github.io/lojaJS/
 ```
 
 ---
@@ -151,7 +151,7 @@ Settings → Pages → Source:  main → root → Save
 ## 📁 Estrutura do Projeto
 
 ```
-loja-virtual-completa/
+lojaJS/
 │
 ├── index.html          # Estrutura HTML principal
 ├── styles.css          # Estilos CSS (variáveis, layout, componentes)
@@ -481,7 +481,7 @@ do Software, sujeito às seguintes condições:  [...]
 
 **Abimael de Menezes Pedro**
 
-[![Website](https://img.shields.io/badge/Website-abimaeldev. eng.br-blue? style=for-the-badge&logo=google-chrome)](https://www.abimaeldev.eng.br/)
+[![Website](https://img.shields.io/badge/Website-abimaeldev.eng.br-blue?style=for-the-badge&logo=google-chrome)](https://www.abimaeldev.eng.br/)
 [![GitHub](https://img.shields.io/badge/GitHub-bimadevfull-black?style=for-the-badge&logo=github)](https://github.com/bimadevfull)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abimael_Pedro-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/abimaelpedro)
 
@@ -502,9 +502,9 @@ do Software, sujeito às seguintes condições:  [...]
 
 Encontrou um bug?  Tem uma sugestão? 
 
-- 🐛 [Abra uma Issue](https://github.com/bimadevfull/loja-virtual-completa/issues)
-- 💬 [Inicie uma Discussion](https://github.com/bimadevfull/loja-virtual-completa/discussions)
-- 📧 Email: contato@abimaeldev. eng.br
+- 🐛 [Abra uma Issue](https://github.com/bimadevfull/lojaJS/issues)
+- 💬 [Inicie uma Discussion](https://github.com/bimadevfull/lojaJS/discussions)
+- 📧 Email: contato@abimaeldev.eng.br
 
 ---
 
